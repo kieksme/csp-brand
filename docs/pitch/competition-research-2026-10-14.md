@@ -4,7 +4,7 @@ Stand: 14. Oktober 2026. Produktbaseline CSP 0.13.4. Grundlage sind öffentlich 
 
 ## Ergebnis für den Pitch
 
-CSP positioniert sich als kundeneigenes, an bestehende Servicequellen angepasstes Portal mit optionaler KI und direktem menschlichem Zugang. Bezahlt werden Einrichtung, Anpassung, Integration und Übergabe. Der MIT-Code, das Plugin-SDK und mitgelieferte Entwicklungs-Skills ermöglichen Weiterentwicklung durch das Kundenteam. Gemeinsame UI-Komponenten und CI-Tokens unterstützen ein konsistentes Erscheinungsbild.
+CSP positioniert sich als kundeneigenes, an bestehende Servicequellen angepasstes Portal mit optionaler KI und direktem menschlichem Zugang. Bezahlt werden Einrichtung, Anpassung, Integration und Übergabe. Der GPL-3.0-Code, das Plugin-SDK und mitgelieferte Entwicklungs-Skills ermöglichen Weiterentwicklung durch das Kundenteam. Gemeinsame UI-Komponenten und CI-Tokens unterstützen ein konsistentes Erscheinungsbild.
 
 Das ist eine **Positionierung durch die Kombination von Produkt und Projektleistung**, kein belegtes weltweit exklusives Alleinstellungsmerkmal. Open Source, Self-Hosting, KI, freie Modellwahl, Integrationen und menschliche Übergabe sind einzeln auch bei Wettbewerbern vorhanden. Anbieter und Partner verkaufen ebenfalls Einführung und Schulung. Eine obligatorische CSP-Lizenz-, Sitzplatz- oder KI-Lösungsgebühr entfällt; Infrastruktur, Modelle, externe Dienste, Wartung und Weiterentwicklung bleiben zu budgetieren.
 
@@ -16,7 +16,7 @@ Primärgrundlagen: [CSP-Lizenz](https://github.com/kieksme/csp/blob/main/LICENSE
 
 Breite Support-Suite mit Ticketing, Wissen, Messaging, Telefonie und KI. Suite Team wird mit **55 USD pro Agent und Monat bei jährlicher Zahlung** ausgewiesen; das günstigere Support Team für 19 USD ist kein gleichwertiges Omnichannel-Paket. Zusätzliche Funktionen und Nutzung können weitere Kosten verursachen. Die 2026 eingeführten Resolution-Allowance-/Tier-Modelle hängen vom Account ab; ein universeller Preis pro KI-Lösung wird hier bewusst nicht angesetzt. Dokumentierte Workflows erlauben direkte menschliche Eskalation ohne generierte KI-Antwort.
 
-**CSP-Abgrenzung:** eigenes Portal und frei bearbeitbarer MIT-Produktcode statt Übernahme einer vollständigen Support-Suite. Zendesk hat den größeren Ticketing- und Workflowumfang. Integrationen und ein vorgeschalteter KI-Service sind kein exklusives CSP-Merkmal.
+**CSP-Abgrenzung:** eigenes Portal und frei bearbeitbarer GPL-3.0-Produktcode statt Übernahme einer vollständigen Support-Suite. Zendesk hat den größeren Ticketing- und Workflowumfang. Integrationen und ein vorgeschalteter KI-Service sind kein exklusives CSP-Merkmal.
 
 Quellen: [Preise](https://www.zendesk.com/pricing/), [aktuelle Resolution Allowance](https://support.zendesk.com/hc/en-us/articles/11207423976986-Increasing-your-resolution-allowance), [Ankündigung vom 19.05.2026, teilweise damaliger Early Access](https://www.zendesk.com/newsroom/press-releases/relate-2026/), [direkter Human-Handoff](https://support.zendesk.com/hc/en-us/articles/10412442245914-Workflow-recipe-Using-an-AI-agent-to-collect-customer-info-and-immediately-escalate-to-a-human-agent).
 
@@ -32,7 +32,7 @@ Quellen: [Omni-Preise](https://www.freshworks.com/freshdesk/omni/pricing/), [Add
 
 Messenger, Inbox, Ticketing, Help Center und KI-Agent. Essential wird in der jährlichen Preisansicht mit **29 USD pro Sitzplatz und Monat** ausgewiesen; Fin kostet zusätzlich **0,99 USD pro Outcome**. Ein Outcome kann auch eine erfolgreich abgeschlossene Procedure mit Übergabe umfassen. Fin ist außerdem eigenständig für bestehende Helpdesks erhältlich, mit Mindestabnahme und ohne Intercom-Sitzplätze. Direkte menschliche Eskalation ist konfigurierbar.
 
-**CSP-Abgrenzung:** MIT-Portal und Übergabe zur eigenen Entwicklung ohne obligatorische CSP-Outcome-Gebühr. „Wir ergänzen vorhandene Systeme“ allein grenzt CSP nicht von Fin ab. Fin bietet weitergehende automatisierte Abläufe; CSP-KI erzeugt keine eigenständigen Ticket- oder Alert-Aktionen.
+**CSP-Abgrenzung:** GPL-3.0-Portal und Übergabe zur eigenen Entwicklung ohne obligatorische CSP-Outcome-Gebühr. „Wir ergänzen vorhandene Systeme“ allein grenzt CSP nicht von Fin ab. Fin bietet weitergehende automatisierte Abläufe; CSP-KI erzeugt keine eigenständigen Ticket- oder Alert-Aktionen.
 
 Quellen: [Preise und Outcome-Definition](https://www.intercom.com/pricing), [Herstellervergleich mit jährlichen Preisen](https://www.intercom.com/learning-center/intercom-vs-pylon), [Eskalationsregeln](https://www.intercom.com/help/en/articles/12396892-manage-fin-ai-agent-s-escalation-guidance-and-rules), [Workflow bei direktem Wunsch nach einem Menschen](https://www.intercom.com/help/en/articles/10032299-use-fin-ai-agent-in-workflows).
 
@@ -58,7 +58,7 @@ Quellen: [Service Collection und Preise](https://www.atlassian.com/collections/s
 
 Enterprise-CSM mit Case Management, Kunden-/Partnerportal, Playbooks und KI. Die aktuelle Preisübersicht führt CSM Advanced und CSM Prime auf. Preise werden individuell angeboten; es gibt keinen belastbaren öffentlichen Agentenpreis für diesen Vergleich. Die Seite nennt unbegrenzte Virtual-Agent-Gespräche in den Paketen, deshalb wird hier kein erfundener Preis pro Gespräch angesetzt.
 
-**CSP-Abgrenzung:** begrenztes Portal-/Integrationsprojekt mit MIT-Code und Übergabe. ServiceNow ist besonders für umfassende Enterprise-Serviceprozesse relevant. Aus Listeninformationen lassen sich weder ein seriöser Gesamtkostenvergleich noch pauschale Aussagen über Projektdauer ableiten.
+**CSP-Abgrenzung:** begrenztes Portal-/Integrationsprojekt mit GPL-3.0-Code und Übergabe. ServiceNow ist besonders für umfassende Enterprise-Serviceprozesse relevant. Aus Listeninformationen lassen sich weder ein seriöser Gesamtkostenvergleich noch pauschale Aussagen über Projektdauer ableiten.
 
 Quelle: [CSM-Pakete und Angebotsmodell](https://www.servicenow.com/products/customer-service-management/pricing.html).
 
@@ -66,7 +66,7 @@ Quelle: [CSM-Pakete und Angebotsmodell](https://www.servicenow.com/products/cust
 
 Angrenzender Plattformbaukasten, keine unmittelbar gleichartige fertige Helpdesk-Suite. Copilot Studio ermöglicht externe Agenten; ein Paket mit **25.000 Copilot Credits kostet 200 USD/Monat**, alternativ existiert verbrauchsabhängige Azure-Abrechnung. Credits werden je Aktion verbraucht und sind keine Gespräche. Power Pages wird separat nach aktiven Portalnutzern lizenziert: die jährlichen Einstiegsansichten zeigen **200 USD/Monat für 100 authentifizierte Nutzer pro Website** bzw. **75 USD für 500 anonyme Nutzer**.
 
-**CSP-Abgrenzung:** vorhandene MIT-Portalbasis, SDK und Skills gegenüber einer kommerziellen Plattform. Beide brauchen Integration. PAYG kann ohne feste Vorauslizenz genutzt werden; „alle Alternativen erzwingen ein Abo“ wäre falsch. Die separate Plattform- und Agentenabrechnung ist keine automatische Gesamtsumme für jedes Kundenprojekt.
+**CSP-Abgrenzung:** vorhandene GPL-3.0-Portalbasis, SDK und Skills gegenüber einer kommerziellen Plattform. Beide brauchen Integration. PAYG kann ohne feste Vorauslizenz genutzt werden; „alle Alternativen erzwingen ein Abo“ wäre falsch. Die separate Plattform- und Agentenabrechnung ist keine automatische Gesamtsumme für jedes Kundenprojekt.
 
 Quellen: [Copilot Studio](https://www.microsoft.com/en-us/copilot/pricing/copilot-studio), [Power-Pages-Lizenzierung](https://learn.microsoft.com/en-us/power-platform/admin/powerapps-flow-licensing-faq), [aktive Portalnutzer](https://learn.microsoft.com/en-us/power-pages/admin/website-consumption-reports).
 
@@ -108,7 +108,7 @@ Quellen: [Funktionsumfang](https://www.glpi-project.org/en/), [Lizenz und freie 
 
 | Argument                                        | Bewertung                                                                                | Formulierung für den Pitch                                                                           |
 | ----------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Open Source                                     | Zutreffend, aber kein exklusiver USP                                                     | „Sie erhalten den MIT-Produktcode und können selbst weiterentwickeln.“                               |
+| Open Source                                     | Zutreffend, aber kein exklusiver USP                                                     | „Sie erhalten den GPL-3.0-Produktcode und können selbst weiterentwickeln.“                           |
 | Kein verpflichtendes CSP-Abo                    | Zutreffend; FreeScout und andere freie Kernprodukte sind Gegenbeispiele zur Exklusivität | „Sie bezahlen das vereinbarte Integrationsprojekt. Betrieb und Fremdkosten legen wir separat offen.“ |
 | Eigene Systeme behalten                         | Zielarchitektur, auch bei Konkurrenz möglich                                             | „Wir verbinden Ihre ausgewählten Servicequellen in einem eigenen Portal.“                            |
 | Status + Bereitschaft + Wissen + Supportzugänge | Konkreter CSP-Fokus, kein bewiesenes Marktmonopol                                        | „Ein Einstieg für Kontakt, Systemstatus und Supportwissen.“                                          |

@@ -2,7 +2,7 @@
 
 ## Positionierung
 
-CSP bündelt Kundenservice, Bereitschaft, Status und Wissen. Das Produkt ist Open Source unter MIT. kieks.me verkauft die Einrichtung, Anpassung und Integration als individuell vereinbartes Projekt. Übergabe und Skills ermöglichen eigenständige Weiterentwicklung. Kein verpflichtendes Abonnement; Provider- und Infrastrukturkosten werden separat offengelegt.
+CSP bündelt Kundenservice, Bereitschaft, Status und Wissen. Das Produkt ist Open Source unter GPL-3.0. kieks.me verkauft die Einrichtung, Anpassung und Integration als individuell vereinbartes Projekt. Übergabe und Skills ermöglichen eigenständige Weiterentwicklung. Kein verpflichtendes Abonnement; Provider- und Infrastrukturkosten werden separat offengelegt.
 
 **Claim:** Ihr Serviceportal. Ihr Code. Ihre Freiheit.
 
@@ -39,4 +39,4 @@ Social-Vorschauen liegen als editierbare SVGs und PNGs mit 1200 × 630 px in `as
 
 ## Rechte
 
-Die Website und Skills sind MIT. Markenassets haben eigene [Nutzungsregeln](../BRAND-LICENSE.md); Schriftrechte siehe [Third-party notices](../THIRD-PARTY-NOTICES.md). Kundenbranding ist unabhängig von dieser Produktmarke.
+Die Website und Skills sind GPL-3.0. Markenassets haben eigene [Nutzungsregeln](../BRAND-LICENSE.md); Schriftrechte siehe [Third-party notices](../THIRD-PARTY-NOTICES.md). Kundenbranding ist unabhängig von dieser Produktmarke.

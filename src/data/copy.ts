@@ -18,7 +18,7 @@ export const copy = {
       third: "Ihre Freiheit.",
       text: "Support, Status und Wissen an einem Ort. KI kann Routinearbeit reduzieren und Kosten sparen. Ihre Kunden wählen jederzeit den direkten Weg zum Serviceteam – auch ohne KI.",
       proof: [
-        "Open Source · MIT",
+        "Open Source · GPL-3.0",
         "Einrichtung statt Lizenzverkauf",
         "Kein verpflichtendes Abo",
         "Direkter Kontakt auch ohne KI",
@@ -73,7 +73,7 @@ export const copy = {
       cards: [
         {
           title: "Keine CSP-Lizenzgebühr",
-          text: "Das Produkt steht unter MIT. Sie können es nutzen, verändern und in Ihrer eigenen Infrastruktur betreiben.",
+          text: "Das Produkt steht unter der GPL-3.0. Sie können es nutzen, verändern und in Ihrer eigenen Infrastruktur betreiben.",
         },
         {
           title: "Kein verpflichtendes Abo",
@@ -198,7 +198,7 @@ export const copy = {
         {
           question: "Was genau bezahlen wir?",
           answer:
-            "Die vereinbarte Einrichtung, Anpassung, Integration und Übergabe. CSP selbst ist Open Source unter MIT. Ein individuelles Angebot macht den Projektumfang und separate Anbieter- oder Infrastrukturkosten transparent.",
+            "Die vereinbarte Einrichtung, Anpassung, Integration und Übergabe. CSP selbst ist Open Source unter GPL-3.0. Ein individuelles Angebot macht den Projektumfang und separate Anbieter- oder Infrastrukturkosten transparent.",
         },
         {
           question: "Gibt es ein Abonnement oder laufende Lizenzkosten?",
@@ -209,7 +209,7 @@ export const copy = {
           question:
             "Können wir das Portal selbst betreiben und weiterentwickeln?",
           answer:
-            "Ja. Die MIT-Lizenz erlaubt Nutzung und Änderungen. Sie erhalten den Projektstand, Dokumentation und Skills für Branding, Inhalte und eigene Plugins. Die Nutzung der CSP-Markenassets ist separat geregelt.",
+            "Ja. Die GPL-3.0 erlaubt Nutzung und Änderungen. Sie erhalten den Projektstand, Dokumentation und Skills für Branding, Inhalte und eigene Plugins. Die Nutzung der CSP-Markenassets ist separat geregelt.",
         },
         {
           question: "Kann das Portal unser Ticketsystem ersetzen?",
@@ -245,7 +245,7 @@ export const copy = {
       privacy: "Datenschutz",
       repo: "Website & Skills",
       copyright:
-        "Ein Angebot der kieks.me GbR. Produktcode: MIT. Markenassets: gesonderte Nutzungsregeln.",
+        "Ein Angebot der kieks.me GbR. Produktcode: GPL-3.0. Markenassets: gesonderte Nutzungsregeln.",
     },
     brand: {
       title: "Ein klarer Auftritt. Ein offenes System.",
@@ -257,7 +257,7 @@ export const copy = {
       typography: "Klarheit in jeder Zeile.",
       download: "Brand-Dateien ansehen",
       rights:
-        "Website-Code und Skills sind MIT-lizenziert. Logo, Bildmarke und Markenanwendungen sind von dieser Lizenz ausgenommen. Details regelt BRAND-LICENSE.md.",
+        "Website-Code und Skills sind GPL-3.0-lizenziert. Logo, Bildmarke und Markenanwendungen sind von dieser Lizenz ausgenommen. Details regelt BRAND-LICENSE.md.",
       rules:
         "Logo nicht verzerren oder umfärben. Mindestens eine halbe Symbolhöhe Freiraum lassen. Kleine Anwendungen nutzen das Icon; die Wortmarke bleibt ab 120 px Breite lesbar.",
     },
@@ -309,7 +309,7 @@ export const copy = {
       third: "Your freedom.",
       text: "Support, status and knowledge in one place. AI can reduce routine work and costs. Your customers can choose a direct route to your service team at any time, including without AI.",
       proof: [
-        "Open source · MIT",
+        "Open source · GPL-3.0",
         "Setup instead of licence sales",
         "No mandatory subscription",
         "Direct contact without AI",
@@ -368,7 +368,7 @@ export const copy = {
       cards: [
         {
           title: "No CSP licence fee",
-          text: "The product is MIT-licensed. Use it, change it and run it on your own infrastructure.",
+          text: "The product is GPL-3.0-licensed. Use it, change it and run it on your own infrastructure.",
         },
         {
           title: "No mandatory subscription",
@@ -493,7 +493,7 @@ export const copy = {
         {
           question: "What exactly do we pay for?",
           answer:
-            "The agreed setup, customisation, integration and handover. CSP itself is open source under MIT. An individual proposal makes the scope and separate provider or infrastructure costs clear.",
+            "The agreed setup, customisation, integration and handover. CSP itself is open source under GPL-3.0. An individual proposal makes the scope and separate provider or infrastructure costs clear.",
         },
         {
           question: "Is there a subscription or recurring licence fee?",
@@ -503,7 +503,7 @@ export const copy = {
         {
           question: "Can we run and develop the portal ourselves?",
           answer:
-            "Yes. The MIT licence allows use and modification. You receive the project code, documentation and skills for branding, content and custom plugins. Use of CSP brand assets is governed separately.",
+            "Yes. The GPL-3.0 licence allows use and modification. You receive the project code, documentation and skills for branding, content and custom plugins. Use of CSP brand assets is governed separately.",
         },
         {
           question: "Can the portal replace our ticket system?",
@@ -539,7 +539,7 @@ export const copy = {
       privacy: "Privacy",
       repo: "Website & skills",
       copyright:
-        "An offer by kieks.me GbR. Product code: MIT. Brand assets: separate terms of use.",
+        "An offer by kieks.me GbR. Product code: GPL-3.0. Brand assets: separate terms of use.",
     },
     brand: {
       title: "A clear identity. An open system.",
@@ -551,7 +551,7 @@ export const copy = {
       typography: "Clarity in every line.",
       download: "Explore the brand files",
       rights:
-        "Website code and skills are MIT-licensed. The logo, symbol and brand applications are excluded from that licence. BRAND-LICENSE.md defines their terms of use.",
+        "Website code and skills are GPL-3.0-licensed. The logo, symbol and brand applications are excluded from that licence. BRAND-LICENSE.md defines their terms of use.",
       rules:
         "Do not stretch or recolour the logo. Leave at least half a symbol height of clear space. Use the icon for small applications; use the wordmark at 120 px wide or larger.",
     },

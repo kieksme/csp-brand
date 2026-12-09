@@ -55,8 +55,8 @@ GitHub Actions prüft Formatierung, Typen, Katalog/Übersetzungen, Build und Des
 
 SEO-Hosts und Buchung bleiben konfigurierbar, bis die Marketing-Entscheidungen feststehen (siehe `.env.example`): `CSP_BRAND_CANONICAL_URL` / `CSP_BRAND_NOINDEX` für einen nicht indexierten Zweit-Host, `CSP_BRAND_BOOKING_URL` für den Buchungs-CTA (leer = bisheriges mailto-Verhalten), plus optionale JSON-LD-Werte `CSP_BRAND_ORG_LOCALITY` und `CSP_BRAND_ORG_LOGO_URL`.
 
-Impressum und Datenschutz verlinken auf die bestehenden Anbieter-Seiten. Diese Website sendet Anfragen über den E-Mail-Client und verarbeitet kein eigenes Kontaktformular. Quellcode/Skills sind MIT, Brand-Assets separat lizenziert. Siehe THIRD-PARTY-NOTICES.md für Schrift- und Bildhinweise.
+Impressum und Datenschutz verlinken auf die bestehenden Anbieter-Seiten. Diese Website sendet Anfragen über den E-Mail-Client und verarbeitet kein eigenes Kontaktformular. Quellcode/Skills sind GPL-3.0, Brand-Assets separat lizenziert. Siehe THIRD-PARTY-NOTICES.md für Schrift- und Bildhinweise.
 
 ## English
 
-A bilingual marketing site, brand system and customer skill package for CSP by kieks.me. The product is open source under MIT. Setup, integration and handover are agreed as an individual project without a mandatory subscription; third-party and infrastructure costs are separate. Copy the three skill folders into the customer repository's `.agents/skills/`; see [handover instructions](docs/handover.md). Shared React components and CI tokens, Astro static build, local fonts, GitHub Pages/Netlify and no contact backend. Brand artwork has separate terms.
+A bilingual marketing site, brand system and customer skill package for CSP by kieks.me. The product is open source under GPL-3.0. Setup, integration and handover are agreed as an individual project without a mandatory subscription; third-party and infrastructure costs are separate. Copy the three skill folders into the customer repository's `.agents/skills/`; see [handover instructions](docs/handover.md). Shared React components and CI tokens, Astro static build, local fonts, GitHub Pages/Netlify and no contact backend. Brand artwork has separate terms.
