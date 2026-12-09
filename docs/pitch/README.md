@@ -8,7 +8,7 @@ Die [Wettbewerbsrecherche](competition-research-2026-10-14.md) dokumentiert elf 
 
 Für einen kurzen Kundenpitch: Folien 1–8, 13–18 und eine passende Vergleichsfolie auswählen. Folie 9 zeigt die Marktübersicht; 10 vergleicht Support-Suiten, 11 ITSM/Plattformen, 12 Open-Source-Alternativen. Folie 19 dient der internen Diskussion, 20 technischen Rückfragen. Folien 21–24 ergänzen Preislogik, Eigenbetrieb und Messgrenzen.
 
-Der USP wird als Kombination aus eigenem MIT-Serviceportal, Integration bestehender Quellen und Übergabe von Code und Skills dargestellt. Open Source, Modellwahl und menschliche Übergabe sind einzeln keine exklusiven Marktmerkmale. Vollständiges Ticketing/ITSM bleibt Aufgabe spezialisierter Systeme.
+Der USP wird als Kombination aus eigenem GPL-3.0-Serviceportal, Integration bestehender Quellen und Übergabe von Code und Skills dargestellt. Open Source, Modellwahl und menschliche Übergabe sind einzeln keine exklusiven Marktmerkmale. Vollständiges Ticketing/ITSM bleibt Aufgabe spezialisierter Systeme.
 
 Die 80 % KI-Vorfilterung sind ausdrücklich ein Zielwert ohne eigene Messung. Direkter menschlicher Support, mögliche Fremdkosten und die Übergabe von Skills bleiben klar sichtbar. Listenpreise verschiedener Pakete und KI-Abrechnungseinheiten sind keine Gesamtkosten- oder Leistungsrangliste.
 

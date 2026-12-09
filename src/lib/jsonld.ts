@@ -60,7 +60,7 @@ function buildSoftwareApplication(locale: Locale, description: string) {
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",
     softwareVersion: productVersion,
-    license: "https://opensource.org/licenses/MIT",
+    license: "https://www.gnu.org/licenses/gpl-3.0.html",
     isAccessibleForFree: true,
     // TODO: ⟦PLATZHALTER: is kieksme/csp public?⟧ (E11) — adjust if the product repo is private.
     codeRepository: "https://github.com/kieksme/csp",

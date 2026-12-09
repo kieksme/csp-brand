@@ -51,4 +51,4 @@ Brand assets are exported under `@kieksme/csp-ui/brand/*`; use a bundler's ?url 
 
 ## Licence
 
-Components and token code are MIT. Bundled CSP logos have separate terms in brand/LICENSE.md. Inter is OFL in fonts/LICENSE.txt; Lucide/Feather notices are in THIRD-PARTY-NOTICES.md. No exclusive rights to colour values are asserted.
+Components and token code are GPL-3.0. Bundled CSP logos have separate terms in brand/LICENSE.md. Inter is OFL in fonts/LICENSE.txt; Lucide/Feather notices are in THIRD-PARTY-NOTICES.md. No exclusive rights to colour values are asserted.

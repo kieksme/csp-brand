@@ -26,6 +26,6 @@ Stories and Storybook dependencies are excluded from the distributed UI package.
 
 ## Contracts
 
-Use LinkButton for navigation and Button for actions. Native disabled and busy states prevent unintended actions. FormField links hints and errors through aria-describedby/aria-invalid. Icons are decorative unless explicitly labelled. Customer themes are inherited only through the opt-in csp-ui-portal wrapper/adapter. CSP logos retain their own terms; components and tokens are MIT.
+Use LinkButton for navigation and Button for actions. Native disabled and busy states prevent unintended actions. FormField links hints and errors through aria-describedby/aria-invalid. Icons are decorative unless explicitly labelled. Customer themes are inherited only through the opt-in csp-ui-portal wrapper/adapter. CSP logos retain their own terms; components and tokens are GPL-3.0.
 
 The website serves the versioned tarball from /downloads/. No npm publication is implied. Use matching CSS and JS from one UI package version. Keep customer-specific processes and provider secrets out of the UI library.
