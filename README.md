@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-banner-dark.svg">
+  <img src="assets/readme-banner-light.svg" alt="CSP by kieks.me: Marketing-Website und Corporate Identity" width="100%">
+</picture>
+
 # CSP by kieks.me
 
 Marketing-Website und Corporate Identity für das [Customer Service Portal](https://github.com/kieksme/csp). CSP ist Open Source. kieks.me bietet Einrichtung und Integration als individuelles Projekt mit Code- und Skill-Übergabe an, ohne verpflichtendes Abonnement. Externe Anbieter und Infrastruktur können eigene Kosten verursachen.
