@@ -41,8 +41,8 @@ jobs:
       - name: Build for the configured Pages URL
         if: steps.pages.outcome == 'success'
         env:
-          CSP_BRAND_SITE_URL: ${{ steps.pages.outputs.origin }}
-          CSP_BRAND_BASE_PATH: ${{ steps.pages.outputs.base_path || '/' }}
+          CSP_BRAND_SITE_URL: https://csp.kieks.me
+          CSP_BRAND_BASE_PATH: /
         run: pnpm build
       - uses: actions/upload-pages-artifact@v5
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
