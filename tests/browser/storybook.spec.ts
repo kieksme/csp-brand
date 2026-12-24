@@ -17,11 +17,11 @@ test("published Storybook has all public components, API docs and CI documentati
     title: string;
     type: string;
   }[];
-  expect(entries.filter((entry) => entry.type === "story")).toHaveLength(48);
+  expect(entries.filter((entry) => entry.type === "story")).toHaveLength(64);
   const docs = entries.filter((entry) => entry.type === "docs");
   expect(
     docs.filter((entry) => /^(Atoms|Molecules)\//.test(entry.title)),
-  ).toHaveLength(13);
+  ).toHaveLength(22);
   // Load every docs route through the real manager and iframe, not only the JSON index.
   for (const entry of docs) {
     await page.goto(`storybook/?path=/docs/${encodeURIComponent(entry.id)}`);
