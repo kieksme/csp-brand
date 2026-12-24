@@ -37,6 +37,32 @@ import "@kieksme/csp-ui/fonts.css"; // optional, local Inter
 
 Components use native props and React callbacks. No `client:*` or Astro-only runtime is required in a React portal. CSS uses csp-ui-prefixed selectors; button/badge/logo/faq-item compatibility classes let the existing brand layout retain its styling.
 
+## Motion components
+
+Small interaction components with motion for portals. All are plain React, need no extra library and respect `prefers-reduced-motion` (movement is removed, state stays visible). Each has a story under Atoms or Molecules.
+
+| Component                 | Use                                                                                                                             |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| `Toggle`                  | Switch (`role="switch"`) whose knob squashes while pressed                                                                      |
+| `HoldButton`              | Confirms a risky action by holding the button or Space/Enter; releasing early cancels                                           |
+| `ProgressButton`          | Button that becomes a progress bar and ends with a drawn checkmark; state is controlled (`idle`, `loading`, `success`, `error`) |
+| `Skeleton`, `Loadable`    | Loading placeholder and its hand-over to the content without layout jump                                                        |
+| `Tabs`                    | Tabs with a gliding pill; arrow keys, Home and End                                                                              |
+| `OdometerNumber`          | Number whose digits roll; screen readers get the formatted number once                                                          |
+| `ToastStack`, `useToasts` | Stacked notifications in a polite live region with automatic removal                                                            |
+| `AvatarGroup`             | Overlapping avatars that fan out on hover or focus, with a +N counter                                                           |
+
+```tsx
+import { HoldButton, ProgressButton, Tabs } from "@kieksme/csp-ui";
+
+<HoldButton onConfirm={closeChat} hint="Hold to close">
+  Close conversation
+</HoldButton>;
+<ProgressButton state={saving ? "loading" : "idle"} onClick={save}>
+  Save
+</ProgressButton>;
+```
+
 ## Astro
 
 Install `@astrojs/react`, add react() in astro.config, then render the same components. Use client:load only for an interactive React demo or a component needing browser callbacks; ordinary links, badges, icons and native disclosures render statically. The Brand website's adapters under src/components/atoms demonstrate slot compatibility.
