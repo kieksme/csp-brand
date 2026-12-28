@@ -16,6 +16,13 @@
 
 - Lucide als zentrale Icon-Library für Plugin-Symbole, Navigation, Pfeile und Statusmarker integriert; Lizenzhinweise ergänzt.
 
+## [1.1.0](https://github.com/kieksme/csp-brand/compare/v1.0.0...v1.1.0) (2026-12-24)
+
+
+### Features
+
+* **ui:** Bewegungskomponenten für Portale (Toggle, HoldButton, ProgressButton, Tabs und mehr) ([#10](https://github.com/kieksme/csp-brand/issues/10)) ([2577a4e](https://github.com/kieksme/csp-brand/commit/2577a4e3e0eeaad5b84dfa71d691477144bde9fd))
+
 ## 1.0.0 — 2026-10-13
 
 - Neue Corporate Identity für CSP by kieks.me, mit kantigem Headset-Logo, editierbaren Varianten und deutsch-englischen Social-Bildern.

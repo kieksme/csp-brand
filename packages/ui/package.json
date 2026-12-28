@@ -1,6 +1,6 @@
 {
   "name": "@kieksme/csp-ui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Shared React components and corporate identity for CSP portals and Astro websites.",
   "type": "module",
   "license": "GPL-3.0-only",
