@@ -65,3 +65,7 @@ Impressum und Datenschutz verlinken auf die bestehenden Anbieter-Seiten. Diese W
 ## English
 
 A bilingual marketing site, brand system and customer skill package for CSP by kieks.me. The product is open source under GPL-3.0. Setup, integration and handover are agreed as an individual project without a mandatory subscription; third-party and infrastructure costs are separate. Copy the three skill folders into the customer repository's `.agents/skills/`; see [handover instructions](docs/handover.md). Shared React components and CI tokens, Astro static build, local fonts, GitHub Pages/Netlify and no contact backend. Brand artwork has separate terms.
+
+## GitHub-Actions-Runner
+
+Die Workflows verwenden die Organisationsgruppe `homelab-public` für CI, Builds und Releases. Die Gruppe stellt den Homelab-Runner `runner-kieksme` bereit und ist auch für öffentliche Repositories vorgesehen. Bereits getrennte interne Deploy-Jobs bleiben auf `homelab-private`; öffentliche PR-Jobs werden dieser privaten Gruppe nicht zugeordnet. Ein verfügbarer Runner in der jeweiligen Gruppe ist Voraussetzung für die Ausführung.
